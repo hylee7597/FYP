@@ -1,0 +1,82 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+parts/
+bin/
+var/
+sdist/
+develop-eggs/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Results, checkpoints, and models — keep out of Git
+results/
+checkpoint*/
+checkpoints/
+transformer_model/
+transformer_model_finetuned/
+
+# Common large binary formats
+*.h5
+*.hdf5
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.joblib
+*.npz
+
+# Dataset exports
+*.csv
+*.tsv
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# Temporary files
+*.tmp
+*.swp
+
+# Ignore virtualenv site-packages that may be present
+.venv/Lib/
+.venv/Scripts/
+
+# Git LFS attrs (tracked via `git lfs track`, but safe to ignore large binaries explicitly)
+*.bin
